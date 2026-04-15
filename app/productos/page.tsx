@@ -1,5 +1,5 @@
+export const dynamic = "force-dynamic";
 'use client'
-
 import { useState, useMemo } from 'react'
 import { useSearchParams } from 'next/navigation'
 import { SlidersHorizontal, X, ChevronDown } from 'lucide-react'
